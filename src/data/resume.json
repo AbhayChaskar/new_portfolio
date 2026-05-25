@@ -1,0 +1,188 @@
+{
+  "personal": {
+    "name": "Abhay Chaskar",
+    "title": "Frontend Engineer × AI Agent Architect",
+    "tagline": "I build intelligent interfaces — where pixel-perfect frontends meet autonomous AI systems.",
+    "location": "Bengaluru, India",
+    "email": "abhayrc.521@gmail.com",
+    "yearsOfExperience": 5,
+    "summary": "Experienced technology professional with 5 years building production frontends and AI agent solutions. Team-oriented, analytical, and focused on delivering impactful AI-driven applications.",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/in/abhay-chaskar/",
+      "github": "https://github.com/abhaychaskar",
+      "email": "mailto:abhayrc.521@gmail.com"
+    }
+  },
+  "stats": [
+    { "label": "Years of Experience", "value": 5, "suffix": "+" },
+    { "label": "Manual Work Reduced", "value": 70, "suffix": "%" },
+    { "label": "Performance Gained", "value": 40, "suffix": "%" },
+    { "label": "Projects Shipped", "value": 12, "suffix": "+" }
+  ],
+  "experience": [
+    {
+      "id": "accenture",
+      "company": "Accenture",
+      "role": "Custom Software Engineering Analyst",
+      "location": "Bengaluru, Karnataka",
+      "from": "Nov 2024",
+      "to": "Present",
+      "current": true,
+      "highlights": [
+        "Designed innovative UI prototypes using Generative AI, translating complex prompts into interactive designs.",
+        "Built an autonomous supply chain agent on Microsoft Copilot Studio + Power Automate that analyzes inventory to detect overstock/understock — reducing manual work by 70%.",
+        "Built an AI-powered summary agent using LangChain + OpenAI, integrating and fine-tuning LLMs to automate business processes.",
+        "Built Python analytical pipelines and KPI dashboards for retail inventory, surfacing demand gaps and inter-store transfer recommendations via SQL + Databricks.",
+        "Designed data models for inventory and supply chain analytics — efficient KPI generation and inventory optimization."
+      ]
+    },
+    {
+      "id": "infosys",
+      "company": "Infosys",
+      "role": "Systems Engineer",
+      "location": "Pune, Maharashtra",
+      "from": "Mar 2022",
+      "to": "Oct 2024",
+      "current": false,
+      "highlights": [
+        "Designed and developed interactive SPAs by translating design wireframes into production-grade code.",
+        "Improved application performance and security by 30% via robust error boundaries, optimized component loading, and Electron Builder cross-platform builds.",
+        "Reduced page load time by 25–40% through code splitting, lazy loading, and asset optimization.",
+        "Implemented protected routes, throttling, and debouncing to enhance performance and security.",
+        "Integrated REST APIs with async/await patterns to eliminate callback nesting.",
+        "Packaged executable desktop applications using Electron Builder."
+      ]
+    },
+    {
+      "id": "neosoft",
+      "company": "NeoSOFT Tech.",
+      "role": "Trainee",
+      "location": "Pune, Maharashtra",
+      "from": "Jul 2021",
+      "to": "Mar 2022",
+      "current": false,
+      "highlights": [
+        "Trained in modern frontend technologies and collaborated on a team training project.",
+        "Built a Pizza delivery web application using React.js and Node.js.",
+        "Used CSS, Bootstrap, and MUI for design; Git for version control."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "portfolio",
+      "title": "Interactive Portfolio",
+      "category": "Frontend Engineering",
+      "year": "2025",
+      "description": "Dynamic interactive portfolio in Next.js + React + Tailwind. Prioritizes performance, responsiveness, and intuitive navigation.",
+      "stack": ["Next.js", "React", "Tailwind CSS", "Framer Motion"],
+      "link": "#",
+      "accent": "cyan"
+    },
+    {
+      "id": "scenario-agent",
+      "title": "Scenario Simulation Agent",
+      "category": "AI / Multi-Agent",
+      "year": "2025",
+      "description": "An Intent Detector agent that filters keywords from user queries and chains its output into a Scenario Simulator agent that returns parsed JSON.",
+      "stack": ["LangChain", "OpenAI", "Python", "FastAPI"],
+      "link": "#",
+      "accent": "magenta"
+    },
+    {
+      "id": "supply-chain",
+      "title": "Autonomous Supply Chain Agent",
+      "category": "AI / Enterprise",
+      "year": "2025",
+      "description": "Autonomous agent built on Copilot Studio + Power Automate that detects overstock/understock and recommends inter-store transfers — cutting manual work by 70%.",
+      "stack": ["Copilot Studio", "Power Automate", "Azure", "SQL"],
+      "link": "#",
+      "accent": "violet"
+    },
+    {
+      "id": "admin-dashboard",
+      "title": "Admin Dashboard",
+      "category": "Data Visualization",
+      "year": "2024",
+      "description": "Dynamic and responsive admin panel built in React + Bootstrap with real-time data management, user control, and system monitoring.",
+      "stack": ["React", "Bootstrap", "REST API", "Chart.js"],
+      "link": "#",
+      "accent": "amber"
+    },
+    {
+      "id": "summary-agent",
+      "title": "AI Summary Agent",
+      "category": "GenAI",
+      "year": "2025",
+      "description": "LangChain + OpenAI summary agent with LLM fine-tuning to automate document understanding across business processes.",
+      "stack": ["LangChain", "OpenAI", "Python", "Docker"],
+      "link": "#",
+      "accent": "cyan"
+    },
+    {
+      "id": "retail-analytics",
+      "title": "Retail Inventory Analytics",
+      "category": "Data Engineering",
+      "year": "2025",
+      "description": "Python pipelines and KPI dashboards on Databricks surfacing demand gaps and transfer recommendations for retail inventory.",
+      "stack": ["Python", "Databricks", "SQL", "Pandas"],
+      "link": "#",
+      "accent": "magenta"
+    }
+  ],
+  "skills": [
+    { "name": "React.js", "category": "frontend", "level": 95 },
+    { "name": "Next.js", "category": "frontend", "level": 90 },
+    { "name": "JavaScript (ES6)", "category": "frontend", "level": 95 },
+    { "name": "HTML / CSS", "category": "frontend", "level": 95 },
+    { "name": "Python", "category": "backend", "level": 88 },
+    { "name": "FastAPI", "category": "backend", "level": 82 },
+    { "name": "REST API", "category": "backend", "level": 90 },
+    { "name": "SQL", "category": "data", "level": 85 },
+    { "name": "OpenAI", "category": "ai", "level": 90 },
+    { "name": "LangChain", "category": "ai", "level": 85 },
+    { "name": "Azure", "category": "cloud", "level": 80 },
+    { "name": "Docker", "category": "devops", "level": 78 },
+    { "name": "Git", "category": "devops", "level": 92 },
+    { "name": "Jira", "category": "devops", "level": 85 }
+  ],
+  "tools": [
+    "VS Code",
+    "Antigravity",
+    "Google AI Studio",
+    "n8n",
+    "CursorAI",
+    "Figma",
+    "Databricks",
+    "Postman",
+    "GitHub"
+  ],
+  "expertise": [
+    {
+      "title": "Page Optimization",
+      "description": "Code splitting, lazy loading, asset optimization — measurable 25–40% load-time reductions.",
+      "icon": "gauge"
+    },
+    {
+      "title": "API Integration",
+      "description": "Designing and integrating REST/FastAPI endpoints with robust async patterns and error boundaries.",
+      "icon": "plug"
+    },
+    {
+      "title": "Multi-Agent Orchestration",
+      "description": "Building chained AI agents with LangChain, Copilot Studio, and intent-detection pipelines.",
+      "icon": "network"
+    },
+    {
+      "title": "Data Analytics",
+      "description": "KPI dashboards, Python pipelines, SQL + Databricks for retail and supply-chain insights.",
+      "icon": "chart"
+    }
+  ],
+  "education": {
+    "degree": "Bachelor of Engineering in Computer Science",
+    "institution": "JSPM, Wagholi",
+    "year": "June 2021",
+    "cgpa": "8.3"
+  }
+}
